@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef46a5c640e551242b931b2b9a484876, type: 3}
+  m_Name: Primary_base_turret_01
+  m_EditorClassIdentifier: 
+  m_Mode: 0
+  m_ProjectilePrefab: {fileID: 2318474374423565453, guid: a92519090e9ec9343a81f7b1d20a4053, type: 3}
+  m_ReteOfFire: 0.2
+  m_EnergyUsage: 1
+  m_AmmoUsage: 0
+  m_LaunchSFX: {fileID: 0}

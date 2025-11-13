@@ -1,0 +1,9 @@
+com.SkillFactory.SpaceShooter.launcher-pngs-0 C:\one1\Space Shooter\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\build\generated\res\pngs\release
+com.SkillFactory.SpaceShooter.launcher-resValues-1 C:\one1\Space Shooter\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\build\generated\res\resValues\release
+com.SkillFactory.SpaceShooter.launcher-rs-2 C:\one1\Space Shooter\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\build\generated\res\rs\release
+com.SkillFactory.SpaceShooter.launcher-mergeReleaseResources-3 C:\one1\Space Shooter\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\build\intermediates\incremental\release\mergeReleaseResources\merged.dir
+com.SkillFactory.SpaceShooter.launcher-mergeReleaseResources-4 C:\one1\Space Shooter\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\build\intermediates\incremental\release\mergeReleaseResources\stripped.dir
+com.SkillFactory.SpaceShooter.launcher-merged_res-5 C:\one1\Space Shooter\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\build\intermediates\merged_res\release
+com.SkillFactory.SpaceShooter.launcher-main-6 C:\one1\Space Shooter\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\res
+com.SkillFactory.SpaceShooter.launcher-release-7 C:\one1\Space Shooter\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\release\res
+com.SkillFactory.SpaceShooter.launcher-packaged_res-8 C:\one1\Space Shooter\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\packaged_res\release
